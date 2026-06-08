@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Restaurant Reservation System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Restaurant Reservation System</h1>
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#reservation">Reservation</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Welcome to Our Restaurant</h2>
+    <p>Book your table online quickly and easily.</p>
+</section>
+
+<section id="reservation">
+    <h2>Table Reservation</h2>
+
+    <form id="reservationForm">
+        <input type="text" placeholder="Full Name" required>
+
+        <input type="tel" placeholder="Phone Number" required>
+
+        <input type="email" placeholder="Email Address" required>
+
+        <input type="date" required>
+
+        <input type="time" required>
+
+        <input type="number" placeholder="Number of Guests" min="1" required>
+
+        <button type="submit">Reserve Table</button>
+    </form>
+
+    <div id="message"></div>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Our Restaurant Reservation System allows customers
+        to reserve tables online without waiting in line.
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@restaurant.com</p>
+    <p>Phone: +855 12 345 678</p>
+</section>
+
+<footer>
+    <p>&copy; 2026 Restaurant Reservation System</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
